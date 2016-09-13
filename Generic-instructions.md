@@ -5,7 +5,7 @@
 
 ## Notes
 
-* The method described below is only suitable for **rectangular** images (see imzmlConverter documentation for non-rectangular). 
+* The method described below is only suitable for **rectangular** images (see [imzmlConverter documentation](http://www.cs.bham.ac.uk/~ibs/imzMLConverter/) for non-rectangular). 
 * msConvert command line tool is also available, see msConvert documentation to perform equivalent steps.
 
 ## Steps
