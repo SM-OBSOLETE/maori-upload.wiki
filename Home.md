@@ -12,8 +12,8 @@ Comments and corrections (particularly which software versions this works/doesnâ
 
 Choose your platform:
 
-* [[Thermo QExactive|Thermo instructions]]
 * [[Bruker Solarix FT-ICR|Bruker instructions]]
+* [[Thermo QExactive|Thermo instructions]]
 * [[Waters DESI-QTOF|Waters instructions]]
 
 We are continually updating this guide. If your configuration is not present in the above list please contact your vendor for instructions and share them with us (by email palmer@embl.de).
