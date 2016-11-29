@@ -32,7 +32,7 @@ When importing the dataset into SCiLS Lab ensure that the â€˜Use peak list dataâ
 
 1. Export the overview spectra to CSV
 <br/>![](images/scils-export-overview.png)
-2. Open our [helper web application](https://spatialmetabolomics.github.io/centroidize/) in a new tab and select the overview spectrum CSV file. You'll be guided how to get a peak list.
+2. Open our [helper web application](https://metaspace2020.github.io/centroidize/) in a new tab and select the overview spectrum CSV file. You'll be guided how to get a peak list.
 
 
 
